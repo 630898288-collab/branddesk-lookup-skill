@@ -1,7 +1,7 @@
 {
   "source": "BrandDesk 品牌资料工作台（公开索引）",
   "note": "仅含有效资料，每日同步；链接照实返回，内部网盘访问用户自有办法。",
-  "generatedAt": "2026-12-07T02:29:44.091Z",
+  "generatedAt": "2026-12-08T02:29:48.332Z",
   "count": 65,
   "records": [
     {
@@ -785,19 +785,6 @@
       "updatedAt": "2026-10-30"
     },
     {
-      "id": 76,
-      "title": "按摩品类产品介绍PPT-【截至2024】",
-      "titleZh": "按摩品类产品介绍PPT-【截至2024】",
-      "titleEn": "",
-      "category": "飞利浦产品资料",
-      "categoryZh": "飞利浦产品资料",
-      "categoryEn": "",
-      "form": "在线链接",
-      "link": "https://pan.deerma.com/f/65c12445dc5c4b8e8d94/",
-      "description": "",
-      "updatedAt": "2026-11-10"
-    },
-    {
       "id": 77,
       "title": "水杯品类产品介绍PPT-【截至2026三季度】",
       "titleZh": "水杯品类产品介绍PPT-【截至2026三季度】",
@@ -812,14 +799,14 @@
     },
     {
       "id": 78,
-      "title": "水健康品类产品介绍PPT-【截至2025三季度】",
-      "titleZh": "水健康品类产品介绍PPT-【截至2025三季度】",
-      "titleEn": "",
+      "title": "水健康品类产品介绍PPT-【截至2026四季度】 / Water Health Category Product Introduction PPT - As of Q4 2026",
+      "titleZh": "水健康品类产品介绍PPT-【截至2026四季度】",
+      "titleEn": "Water Health Category Product Introduction PPT - As of Q4 2026",
       "category": "飞利浦产品资料",
       "categoryZh": "飞利浦产品资料",
       "categoryEn": "",
       "form": "在线链接",
-      "link": "https://pan.deerma.com/f/5673ceeed59c4ef4ac46/",
+      "link": "https://pan.deerma.com/f/8371c3ae08264a3395b2/",
       "description": "",
       "updatedAt": "2026-11-10"
     },
@@ -848,6 +835,19 @@
       "link": "https://work-hub-50935.app.workbuddy.host/a/cab2ebd5-15a",
       "description": "BU、MU 与中央市场部的海外新品物料协作指引，覆盖项目流程、部门职责、交付节点、产品等级与包材注意事项。支持中英文切换；分级清单中待确认内容已标注，适用于新品项目对齐和团队培训。",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": 81,
+      "title": "按摩品类产品介绍PPT-【2026年】",
+      "titleZh": "按摩品类产品介绍PPT-【2026年】",
+      "titleEn": "",
+      "category": "飞利浦产品资料",
+      "categoryZh": "飞利浦产品资料",
+      "categoryEn": "",
+      "form": "在线链接",
+      "link": "https://pan.deerma.com/f/584513c894fa4c1b8a07/",
+      "description": "",
+      "updatedAt": "2026-12-07"
     }
   ]
 }
