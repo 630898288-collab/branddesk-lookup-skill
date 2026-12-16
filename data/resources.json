@@ -1,8 +1,8 @@
 {
   "source": "BrandDesk 品牌资料工作台（公开索引）",
   "note": "仅含有效资料，每日同步；链接照实返回，内部网盘访问用户自有办法。",
-  "generatedAt": "2026-12-15T03:34:05.369Z",
-  "count": 66,
+  "generatedAt": "2026-12-16T03:34:03.164Z",
+  "count": 67,
   "records": [
     {
       "id": 7,
@@ -861,6 +861,19 @@
       "link": "https://deerma66.feishu.cn/base/YPKxbqHg8aUcUxsg8WochYLgnnh?from=from_copylink",
       "description": "市场部产品物料定级管理表，含国内/海外两张表，记录各品类产品的项目等级、物料等级、优先级、目标出货时间与供应商等，用于物料制作规划与资源分级。",
       "updatedAt": "2026-12-14"
+    },
+    {
+      "id": 83,
+      "title": "飞利浦品牌授权与独立站｜新人操作指南 / Philips Brand Authorization and Independent Website | Beginner's Operation Guide",
+      "titleZh": "飞利浦品牌授权与独立站｜新人操作指南",
+      "titleEn": "Philips Brand Authorization and Independent Website | Beginner's Operation Guide",
+      "category": "飞利浦品牌授权",
+      "categoryZh": "飞利浦品牌授权",
+      "categoryEn": "",
+      "form": "在线链接",
+      "link": "https://work-hub-50935.app.workbuddy.host/raw/5615c4c6-3a2?sharecode=CF4RF4VXKI",
+      "description": "面向新人的飞利浦品牌授权与独立站操作指南，涵盖主授权/一级/二级授权、独立站申请、特殊渠道与海关白名单的申请路径、材料清单、分步流程、常见问题及常用入口。整理日期 2026-11-18。",
+      "updatedAt": "2026-12-15"
     }
   ]
 }
