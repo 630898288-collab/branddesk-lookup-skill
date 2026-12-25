@@ -1,8 +1,8 @@
 {
   "source": "BrandDesk 品牌资料工作台（公开索引）",
   "note": "仅含有效资料，每日同步；链接照实返回，内部网盘访问用户自有办法。",
-  "generatedAt": "2026-12-25T03:34:01.020Z",
-  "count": 67,
+  "generatedAt": "2026-12-25T06:41:20.288Z",
+  "count": 69,
   "records": [
     {
       "id": 7,
@@ -874,6 +874,32 @@
       "link": "https://work-hub-50935.app.workbuddy.host/raw/5615c4c6-3a2?sharecode=CF4RF4VXKI",
       "description": "面向新人的飞利浦品牌授权与独立站操作指南，涵盖主授权/一级/二级授权、独立站申请、特殊渠道与海关白名单的申请路径、材料清单、分步流程、常见问题及常用入口。整理日期 2026-11-18。",
       "updatedAt": "2026-12-15"
+    },
+    {
+      "id": 84,
+      "title": "国内线下渠道营销物料库 / Domestic Offline Channel Marketing Materials Library",
+      "titleZh": "国内线下渠道营销物料库",
+      "titleEn": "Domestic Offline Channel Marketing Materials Library",
+      "category": "飞利浦产品资料",
+      "categoryZh": "飞利浦产品资料",
+      "categoryEn": "",
+      "form": "在线链接",
+      "link": "https://philips-material-hub.app.workbuddy.host/?sharecode=DCJRLAQPEK",
+      "description": "飞利浦国内线下渠道营销物料库，按「线下推广」「门店建设」等目录汇总物料（线下推广约6196个文件、门店建设约460个文件），支持整夹打包下载，供国内线下渠道与门店营销取用。 | EN: Philips domestic offline channel marketing materials library aggregates materials under categories such as Offline Promotion and Store Construction (approximately 6,196 files for offline promotion and 460 files for store construction), and supports downloading entire folders as compressed packages for domestic offline channel and store marketing use.",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": 85,
+      "title": "净水品类核心技术 CG 动画视频资料库 / CG Animation Video Library of Core Technologies for Water Purification Products",
+      "titleZh": "净水品类核心技术 CG 动画视频资料库",
+      "titleEn": "CG Animation Video Library of Core Technologies for Water Purification Products",
+      "category": "飞利浦核心技术",
+      "categoryZh": "飞利浦核心技术",
+      "categoryEn": "",
+      "form": "在线链接",
+      "link": "https://storyboard-3d-lib.app.workbuddy.host/?sharecode=GYPRW335FU",
+      "description": "净水品类核心技术三维 CG 动画与分镜参考素材库（页面标题「三维分镜参考素材库」），收录 59 条视频：产品整机、制冰/制冰沙、制冷、即热加热、大流速增程、UV/高温杀菌、滤芯与过滤（含 AQUAPORIN 水通道蛋白）、富锶矿化、自清洁/全时鲜、全屋净水等；每条标注时长、景别、运镜、光影、画质、适用环节及预览/下载地址。 | EN: 3D CG Animation and Storyboard Reference Library for Core Technologies in Water Purification (page title: 3D Storyboard Reference Library), containing 59 videos covering complete products, ice making/slush making, refrigeration, instant heating, high-flow range extension, UV/high-temperature sterilization, filter cartridges and f",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
